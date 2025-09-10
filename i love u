@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I Love You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #fff0f5;
+      color: #d63384;
+      text-align: center;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .gallery img {
+      margin: 10px;
+      width: 300px;
+      max-width: 90%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #fff0f5;
+      font-size: 1em;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>I Love You 💖 My Puchi</h1>
+    <p>Forever and Always</p>
+  </div>
+
+
+    
+  </div>
+
+  <footer>
+    your smile is my favorite sunrise, your laugh my favorite song. Every moment with you feels like magic. Even on quiet days, my heart shouts, “I love you!” You’re my forever and always. Never forget how much you mean to me. 💖
+  </footer>
+
+</body>
+</html>
